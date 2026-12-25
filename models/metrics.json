@@ -1,0 +1,42 @@
+{
+  "accuracy": 1.0,
+  "confusion_matrix": [
+    [
+      76,
+      0
+    ],
+    [
+      0,
+      76
+    ]
+  ],
+  "report": {
+    "Valid": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 76.0
+    },
+    "Hoaks": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 76.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 152.0
+    }
+  },
+  "n_train": 608,
+  "n_test": 152
+}
